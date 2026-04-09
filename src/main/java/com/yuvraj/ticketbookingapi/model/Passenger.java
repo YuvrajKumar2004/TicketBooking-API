@@ -1,0 +1,12 @@
+package com.yuvraj.ticketbookingapi.model;
+
+import jakarta.persistence.Entity;
+
+@Entity
+public class Passenger {
+
+    private Integer pid;
+    private String pname;
+    private String departure;
+    private String arrival;
+}
